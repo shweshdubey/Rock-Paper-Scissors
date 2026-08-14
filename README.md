@@ -30,13 +30,13 @@ This project was created as a beginner Python project to practice **loops, condi
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/rock-paper-scissors.git
+https://github.com/shweshd/Rock-Paper-Scissors.git
 ```
 
 ### 2. Open the project folder
 
 ```bash
-cd rock-paper-scissors
+cd Rock-Paper-Scissors
 ```
 
 ### 3. Run the Python file
