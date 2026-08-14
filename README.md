@@ -1,4 +1,4 @@
-# 🪨 Rock Paper Scissors Game
+# Rock Paper Scissors Game
 
 A simple **Rock Paper Scissors** game built with Python. The player competes against the computer, with the computer randomly selecting Rock, Paper, or Scissors.
 
